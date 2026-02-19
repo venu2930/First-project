@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cracker-container" aria-hidden="true">
+        <div class="cracker-burst cracker-burst-1">
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+        </div>
+        <div class="cracker-burst cracker-burst-2">
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+        </div>
+        <div class="cracker-burst cracker-burst-3">
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+        </div>
+        <div class="cracker-burst cracker-burst-4">
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+        </div>
+        <div class="cracker-burst cracker-burst-5">
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+        </div>
+        <div class="cracker-burst cracker-burst-6">
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+            <span class="cracker-particle"></span>
+        </div>
+    </div>
+    <div class="container">
+        <div id="welcome-section" class="welcome-section">
+            <h1 class="welcome-title">Welcome</h1>
+            <form id="name-form" class="name-form">
+                <input 
+                    type="text" 
+                    id="name-input" 
+                    placeholder="Enter your name" 
+                    required
+                    autocomplete="off"
+                >
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        
+        <div id="name-display-section" class="name-display-section hidden">
+            <div class="animated-background">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <h2 id="displayed-name" class="displayed-name">
+                <span class="letter-container"></span>
+            </h2>
+            <button id="reset-btn" class="reset-btn">Enter Another Name</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
